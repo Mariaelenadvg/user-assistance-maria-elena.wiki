@@ -19,6 +19,6 @@ Here is my document
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=bJoYvY5flAg">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://github.com/Mariaelenadvg/user-assistance-maria-elena/blob/main/pexels-sora-shimazaki-5668858.jpg" style="width:100%;">
       </a>
 </div>
